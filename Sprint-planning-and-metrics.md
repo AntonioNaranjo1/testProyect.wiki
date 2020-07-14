@@ -27,4 +27,5 @@ Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work
 5. Optionally, under Linked repositories, search for a repository you'd like to link to your project board.
  
 ![](https://docs.github.com/assets/images/help/projects/search-to-link-repository-on-create.png)
+
 6. Click Create project.
