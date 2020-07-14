@@ -1,5 +1,7 @@
 # Sprint planning
 
+For more information, see "[Managing your work on GitHub](https://docs.github.com/en/github/managing-your-work-on-github)"
+
 To start managing sprints we need to have a project. The way to create a project on github is go to projects tab an select "Create a project"
 Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work-on-github/managing-project-boards)
 
