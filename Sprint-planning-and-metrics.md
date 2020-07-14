@@ -10,7 +10,18 @@ Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work
 3. Type a name and description for your project board. 
 ![](https://docs.github.com/assets/images/help/projects/name-description-create-button.png)
 4. Optionally, to add a template to your project board, use the Template: drop-down menu and click a template. 
+
 ![](https://docs.github.com/assets/images/help/projects/project_board_template_drop_down_menu.png)
-5. Optionally, to add a template to your project board, use the Template: drop-down menu and click a template. 
+   Here, you have some options:
+|Template | Description |
+|---------|:------------:|
+|Basic kanban | Track your tasks with To do, In progress, and Done columns|
+|Automated kanban | Cards automatically move between To do, In progress, and Done columns|
+|Automated kanban with review |Cards automatically move between To do, In progress, and Done columns, with additional triggers for pull request review status|
+|Bug triage|	Triage and prioritize bugs with To do, High priority, Low priority, and Closed columns|
+
+
+5. Optionally, under Linked repositories, search for a repository you'd like to link to your project board.
+ 
 ![](https://docs.github.com/assets/images/help/projects/search-to-link-repository-on-create.png)
 6. Click Create project.
