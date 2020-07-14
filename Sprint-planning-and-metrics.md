@@ -6,4 +6,5 @@ Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work
 1. On the top of your profile page, in the main navigation, click Projects.
 ![](https://docs.github.com/assets/images/help/projects/user-projects-tab.png)
 2. Click New Project
+
 ![](https://docs.github.com/assets/images/help/projects/new-project-button.png)
