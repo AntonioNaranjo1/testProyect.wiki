@@ -15,6 +15,7 @@ Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work
 
 ![](https://docs.github.com/assets/images/help/projects/project_board_template_drop_down_menu.png)
    Here, you have some options:
+
 |Template | Description |
 |---------|:------------:|
 |Basic kanban | Track your tasks with To do, In progress, and Done columns|
