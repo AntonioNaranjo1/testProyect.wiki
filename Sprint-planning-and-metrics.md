@@ -5,6 +5,12 @@ Source: [ Github Documents](https://docs.github.com/en/github/managing-your-work
 
 1. On the top of your profile page, in the main navigation, click Projects.
 ![](https://docs.github.com/assets/images/help/projects/user-projects-tab.png)
-2. Click New Project
-
+2. Click New Project 
 ![](https://docs.github.com/assets/images/help/projects/new-project-button.png)
+3. Type a name and description for your project board. 
+![](https://docs.github.com/assets/images/help/projects/name-description-create-button.png)
+4. Optionally, to add a template to your project board, use the Template: drop-down menu and click a template. 
+![](https://docs.github.com/assets/images/help/projects/project_board_template_drop_down_menu.png)
+5. Optionally, to add a template to your project board, use the Template: drop-down menu and click a template. 
+![](https://docs.github.com/assets/images/help/projects/search-to-link-repository-on-create.png)
+6. Click Create project.
